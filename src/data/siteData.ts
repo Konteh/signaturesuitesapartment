@@ -1,35 +1,35 @@
 import type { GalleryCollection, GalleryKey } from "@/types"
 
 export const images = {
-  hero: "images/signature/hero1.jpg",
-  hero1: "images/signature/bedrooms/twobedroom/2bedroom2.jpg",
-  hero2: "images/signature/bedrooms/outside/outside1.jpg",
+  hero: "/images/signature/hero1.jpg",
+  hero1: "/images/signature/bedrooms/twobedroom/2bedroom2.jpg",
+  hero2: "/images/signature/bedrooms/outside/outside1.jpg",
   living:
-    "images/signature/bedrooms/threebedroom/living.jpg",
+    "/images/signature/bedrooms/threebedroom/living.jpg",
   suite:
-    "images/signature/bedrooms/twobedroom/suite.jpg",
+    "/images/signature/bedrooms/twobedroom/suite.jpg",
   lounge:
-    "images/signature/bedrooms/twobedroom/lounge.jpg",
+    "/images/signature/bedrooms/twobedroom/lounge.jpg",
   dining:
-    "images/signature/dining.jpg",
+    "/images/signature/dining.jpg",
   bedroom:
-    "images/signature/bedrooms/threebedroom/bedroom.jpg",
+    "/images/signature/bedrooms/threebedroom/bedroom.jpg",
   detail:
-    "images/signature/details.jpg",
+    "/images/signature/details.jpg",
   building2:
-    "images/signature/bedrooms/outside/building2.jpg",
+    "/images/signature/bedrooms/outside/building2.jpg",
   coast:
-    "images/signature/building.jpg",
+    "/images/signature/building.jpg",
   exterior:
-    "images/signature/outsite.jpg",
+    "/images/signature/outsite.jpg",
   lifestyle:
     "https://images.unsplash.com/photo-1786090741714-4592b4995cb1?auto=format&fit=crop&w=1800&q=86",
   twobedroom:
-    "images/signature/bedrooms/twobedroom/2bedroom.jpg",
+    "/images/signature/bedrooms/twobedroom/2bedroom.jpg",
   threebedroom:
-    "images/signature/bedrooms/threebedroom/3bedroom.jpg",
+    "/images/signature/bedrooms/threebedroom/3bedroom.jpg",
   studio:
-    "images/signature/bedrooms/studio/studio.jpg",
+    "/images/signature/bedrooms/studio/studio.jpg",
 }
 
 export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
@@ -37,21 +37,21 @@ export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
     title: "Living spaces",
     intro: "Calm, generous rooms designed for slow mornings and easy evenings.",
     images: [
-      { src: "images/signature/bedrooms/twobedroom/2bedroom1.jpg", alt: "Bright neutral apartment living room" },
+      { src: "/images/signature/bedrooms/twobedroom/2bedroom1.jpg", alt: "Bright neutral apartment living room" },
       {
-        src: "images/signature/hero2.jpg",
+        src: "/images/signature/hero2.jpg",
         alt: "Modern living room with a sectional sofa and large window",
       },
       {
-        src: "images/signature/bedrooms/threebedroom/3bedroom1.jpg",
+        src: "/images/signature/bedrooms/threebedroom/3bedroom1.jpg",
         alt: "Warm living room with a beige sofa and artwork",
       },
       {
-        src: "images/signature/bedrooms/twobedroom/2bedroom5.jpg",
+        src: "/images/signature/bedrooms/twobedroom/2bedroom5.jpg",
         alt: "Minimal living room with abstract art",
       },
       {
-        src: "images/signature/bedrooms/twobedroom/2bedroom11.jpg",
+        src: "/images/signature/bedrooms/twobedroom/2bedroom11.jpg",
         alt: "Contemporary lounge with a coffee table",
       },
     ],
@@ -62,19 +62,19 @@ export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
     images: [
       { src: images.bedroom, alt: "Serene bedroom at Signature Suites" },
       {
-        src: "images/signature/bedrooms/twobedroom/2bedroom3.jpg",
+        src: "/images/signature/bedrooms/twobedroom/2bedroom3.jpg",
         alt: "Spacious bedroom with modern furniture",
       },
       {
-        src: "images/signature/bedrooms/twobedroom/2bedroom14.jpg",
+        src: "/images/signature/bedrooms/twobedroom/2bedroom14.jpg",
         alt: "Minimal bedroom in soft neutral colours",
       },
       {
-        src: "images/signature/bedrooms/threebedroom/3bedroom9.jpg",
+        src: "/images/signature/bedrooms/threebedroom/3bedroom9.jpg",
         alt: "Bedroom with an arched headboard",
       },
       {
-        src: "images/signature/bedrooms/threebedroom/3bedroom10.jpg",
+        src: "/images/signature/bedrooms/threebedroom/3bedroom10.jpg",
         alt: "Modern bedroom with a dressing table",
       },
     ],
@@ -86,19 +86,19 @@ export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
     images: [
       { src: images.exterior, alt: "Modern apartment building exterior" },
       {
-        src: "images/signature/building1.jpg",
+        src: "/images/signature/building1.jpg",
         alt: "Apartment balconies framed by palm trees",
       },
       {
-        src: "images/signature/bedrooms/outside/pool.jpg",
+        src: "/images/signature/bedrooms/outside/pool.jpg",
         alt: "Tropical modern apartment facade",
       },
       {
-        src: "images/signature/board.jpg",
+        src: "/images/signature/board.jpg",
         alt: "Building and palm trees at sunset",
       },
       {
-        src: "images/signature/building.jpg",
+        src: "/images/signature/building.jpg",
         alt: "White apartment building behind a tall palm",
       },
     ],
@@ -110,19 +110,19 @@ export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
     images: [
       { src: images.detail, alt: "Sculptural chair and apartment details" },
       {
-        src: "images/signature/bedrooms/twobedroom/2bedroom15.jpg",
+        src: "/images/signature/bedrooms/twobedroom/2bedroom15.jpg",
         alt: "Contemporary bathroom vanity and mirror",
       },
       {
-        src: "images/signature/details3.jpg",
+        src: "/images/signature/details3.jpg",
         alt: "Practical apartment wash area",
       },
       {
-        src: "images/signature/details7.jpg",
+        src: "/images/signature/details7.jpg",
         alt: "Modern kitchen with counter seating",
       },
       {
-        src: "images/signature/details4.jpg",
+        src: "/images/signature/details4.jpg",
         alt: "Bright fitted apartment kitchen",
       },
     ],
@@ -134,19 +134,19 @@ export const galleryCollections: Record<GalleryKey, GalleryCollection> = {
     images: [
       { src: images.dining, alt: "Warm open-plan apartment dining space" },
       {
-        src: "images/signature/dining1.jpg",
+        src: "/images/signature/dining1.jpg",
         alt: "Wooden dining table and chairs",
       },
       {
-        src: "images/signature/bedrooms/twobedroom/dining1.jpg",
+        src: "/images/signature/bedrooms/twobedroom/dining1.jpg",
         alt: "Dining table beside a large window",
       },
       {
-        src: "images/signature/bedrooms/twobedroom/dining2.jpg",
+        src: "/images/signature/bedrooms/twobedroom/dining2.jpg",
         alt: "Contemporary dining room in neutral tones",
       },
       {
-        src: "images/signature/dining2.jpg",
+        src: "/images/signature/dining2.jpg",
         alt: "Elegant black and white dining setting",
       },
     ],
@@ -167,15 +167,15 @@ export const apartments = [
       title: "Two-Bedroom Apartment",
       intro: "A closer look at the two-bedroom apartment and its furnished living spaces.",
       images: [
-        { src: "images/signature/bedrooms/twobedroom/2bedroom1.jpg" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom3.jpg", alt: "Dining and lounge area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom4.jpg", alt: "Dining table and seating" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom7.jpg", alt: "Open-plan living area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom5.jpg", alt: "Furnished apartment the loauge area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom8.jpg", alt: "Furnished apartment the loauge area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom9.jpg", alt: "Furnished apartment the loauge area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom12.jpg", alt: "Furnished apartment the loauge area" },
-        { src: "images/signature/bedrooms/twobedroom/2bedroom13.jpg", alt: "Furnished apartment the loauge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom1.jpg" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom3.jpg", alt: "Dining and lounge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom4.jpg", alt: "Dining table and seating" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom7.jpg", alt: "Open-plan living area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom5.jpg", alt: "Furnished apartment the loauge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom8.jpg", alt: "Furnished apartment the loauge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom9.jpg", alt: "Furnished apartment the loauge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom12.jpg", alt: "Furnished apartment the loauge area" },
+        { src: "/images/signature/bedrooms/twobedroom/2bedroom13.jpg", alt: "Furnished apartment the loauge area" },
       ],
     },
   },
@@ -192,14 +192,14 @@ export const apartments = [
       title: "Three-Bedroom Apartment",
       intro: "Explore the three-bedroom apartment and its comfortable shared spaces.",
       images: [
-        { src: "images/signature/bedrooms/threebedroom/3bedroom1.jpg", alt: "Furnished apartment lounge" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom2.jpg", alt: "Furnished apartment lounge" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom4.jpg", alt: "Living area with dining space" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom5.jpg", alt: "Apartment lounge and dining area" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom3.jpg", alt: "Seating area in the apartment" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom6.jpg", alt: "Seating area in the apartment" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom7.jpg", alt: "Seating area in the apartment" },
-        { src: "images/signature/bedrooms/threebedroom/3bedroom8.jpg", alt: "Seating area in the apartment" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom1.jpg", alt: "Furnished apartment lounge" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom2.jpg", alt: "Furnished apartment lounge" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom4.jpg", alt: "Living area with dining space" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom5.jpg", alt: "Apartment lounge and dining area" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom3.jpg", alt: "Seating area in the apartment" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom6.jpg", alt: "Seating area in the apartment" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom7.jpg", alt: "Seating area in the apartment" },
+        { src: "/images/signature/bedrooms/threebedroom/3bedroom8.jpg", alt: "Seating area in the apartment" },
       ],
     },
   },
@@ -216,11 +216,11 @@ export const apartments = [
       title: "Studio Apartment",
       intro: "See the studio apartment alongside its furnished living and dining areas.",
       images: [
-        { src: "images/signature/bedrooms/studio/studio.jpg", alt: "Bedroom in the studio apartment" },
-        { src: "images/signature/bedrooms/studio/studio1.jpg", alt: "Apartment seating area" },
-        { src: "images/signature/bedrooms/studio/studio2.jpg", alt: "Dining table and apartment interior" },
-        { src: "images/signature/bedrooms/studio/studio3.jpg", alt: "Open-plan lounge and dining area" },
-        { src: "images/signature/bedrooms/studio/studio4.jpg", alt: "Furnished apartment lounge" },
+        { src: "/images/signature/bedrooms/studio/studio.jpg", alt: "Bedroom in the studio apartment" },
+        { src: "/images/signature/bedrooms/studio/studio1.jpg", alt: "Apartment seating area" },
+        { src: "/images/signature/bedrooms/studio/studio2.jpg", alt: "Dining table and apartment interior" },
+        { src: "/images/signature/bedrooms/studio/studio3.jpg", alt: "Open-plan lounge and dining area" },
+        { src: "/images/signature/bedrooms/studio/studio4.jpg", alt: "Furnished apartment lounge" },
       ],
     },
   },
