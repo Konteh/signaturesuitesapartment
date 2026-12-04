@@ -1,0 +1,10 @@
+{
+  "description": "Explore elegant serviced apartments in The Gambia, compare amenities, and check stay details through a streamlined booking experience for travelers and families.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
