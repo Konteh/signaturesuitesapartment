@@ -15,6 +15,7 @@
 *.webp               filter=lfs diff=lfs merge=lfs -text
 public/images/**/*.webp -filter -diff -merge -text
 public/images/signature/logo.png -filter -diff -merge -text
+public/images/signature/logoo.png -filter -diff -merge -text
 *.psd                filter=lfs diff=lfs merge=lfs -text
 *.ai                 filter=lfs diff=lfs merge=lfs -text
 *.sketch             filter=lfs diff=lfs merge=lfs -text

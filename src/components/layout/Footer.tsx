@@ -12,7 +12,7 @@ export default function Footer({
           <div className="brand brand--footer">
             <img
               className="brand-logo"
-              src="/images/signature/logo2.png"
+              src="/images/signature/logoo.png"
               alt=""
               style={{ width: 45, height: 45 }}
             />
