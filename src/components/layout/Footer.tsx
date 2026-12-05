@@ -10,7 +10,12 @@ export default function Footer({
       <div className="footer-top">
         <div className="footer-intro">
           <div className="brand brand--footer">
-            <span className="brand-mark">SS</span>
+            <img
+              className="brand-logo"
+              src="/images/signature/logo2.png"
+              alt=""
+              style={{ width: 45, height: 45 }}
+            />
             <span>
               <strong>Signature Suites</strong>
               <small>The Gambia</small>

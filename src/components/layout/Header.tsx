@@ -27,7 +27,12 @@ export default function Header({
         onClick={() => navigate("home")}
         aria-label="Signature Suites home"
       >
-        <span className="brand-mark">SS</span>
+        <img
+          className="brand-logo"
+          src="/images/signature/logo.png"
+          alt=""
+          style={{ width: 45, height: 45 }}
+        />
         <span>
           <strong>Signature Suites</strong>
           <small>The Gambia</small>
